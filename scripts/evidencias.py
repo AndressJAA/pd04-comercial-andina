@@ -21,6 +21,15 @@ try:
         try:
             urllib.request.urlopen(base+"/actuator/health").close();break
         except Exception: time.sleep(1)
+    # Verify actual JAR root and static assets over HTTP, not a browser rendering.
+    static=[]
+    for resource in ["/","/index.html","/css/app.css","/js/app.js","/js/api.js","/js/ui.js","/js/catalogs.js","/js/operations.js","/js/warehouse.js","/js/dashboard.js","/swagger-ui/index.html"]:
+        with urllib.request.urlopen(base+resource) as response:
+            content=response.read()
+            assert response.status==200 and content
+            if resource=="/": assert b'Comercial Andina' in content and b'/js/app.js' in content
+            static.append(dict(ruta=resource,status=response.status,bytes=len(content)))
+    (out/"recursos-frontend.json").write_text(json.dumps(static,indent=2),encoding="utf-8")
     p=call("A","POST","/api/productos",dict(codigo="EVID-001",descripcion="Producto ficticio",unidadMedida="UND",precioVenta=20),201)["id"]
     proveedor=call("A","POST","/api/proveedores",dict(documento="DEMO-PROV",nombre="Proveedor ficticio"),201)["id"]
     cliente=call("A","POST","/api/clientes",dict(documento="DEMO-CLI",nombre="Cliente ficticio"),201)["id"]

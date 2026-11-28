@@ -19,7 +19,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\maven.ps1 clean ve
 java -jar .\target\comercial-andina-1.0.0.jar
 ```
 
-Aplicaci?n: `http://localhost:8080`. Detener con `Ctrl+C`. La ra?z redirige a Swagger UI.
+Aplicaci?n: `http://localhost:8080`. Detener con `Ctrl+C`. La ra?z muestra la interfaz empresarial.
 
 Alternativa de desarrollo:
 
@@ -208,7 +208,7 @@ El repositorio Git es local; `.gitignore` excluye cach?s, temporales, base de da
 
 ## Producci?n, Swagger y Render (segundo bloque)
 
-Swagger: http://localhost:8080/swagger-ui/index.html. La ra?z redirige all?.
+Swagger: http://localhost:8080/swagger-ui/index.html. La ra?z muestra el sistema; Swagger permanece como documentaci?n secundaria.
 Salud p?blica: /actuator/health, sin detalles internos.
 Springdoc 2.8.x es compatible con Boot 3.5: https://springdoc.org/v2/faq.html.
 
@@ -251,3 +251,29 @@ Reproducir HTTP aislado tras compilar: python scripts/evidencias.py.
 
 
 Verificacion final del segundo bloque: 14 pruebas aprobadas y 22 solicitudes HTTP A-F comprobadas. Evidencias en docs/evidencias/.
+
+
+## Interfaz empresarial
+Abrir http://localhost:8080/ o el servicio Render publicado.
+Recursos propios HTML/CSS/JavaScript modular en src/main/resources/static,
+sin CDN ni proceso de compilacion frontend. Navegacion por fragmentos:
+resumen, productos, proveedores, clientes, compras, ventas, inventario y Kardex.
+Compras y ventas usan formularios completos con filas editables, stock visible,
+totales estimados y confirmacion explicita. El servidor calcula los valores
+definitivos. Kardex muestra exclusivamente saldos historicos del backend,
+con exportacion CSV e impresion. No se insertan datos al cargar.
+
+Seguridad: credenciales Basic exclusivamente en memoria; fetch usa
+credentials:omit. Cerrar acceso o recargar elimina las credenciales de la UI.
+GET /api/acceso verifica la autorizacion en prod. El filtro BrowserWriteFilter
+rechaza escrituras con Origin externo o Sec-Fetch-Site distinto de same-origin/none.
+No se habilita CORS; los clientes API no navegadores siguen siendo compatibles.
+Los datos API se escapan al generar HTML; las exportaciones neutralizan
+prefijos de formulas CSV. Mantener HTTPS en produccion.
+Los importes calculados en JavaScript son vistas estimadas; ninguna regla
+de valorizacion ni de stock depende de ellos.
+
+Demostracion visual y remota: docs/demo-interfaz.md.
+Validacion visual pendiente: el host de navegador y el canal nativo de
+Computer Use no estuvieron disponibles; no se afirma una revision real
+en 1920x1080, 1366x768, tablet ni movil. Existen reglas CSS para esos rangos.

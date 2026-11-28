@@ -11,7 +11,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 class DocumentacionTest {
  @Autowired MockMvc mvc;
  @Test void documentacionPublica() throws Exception {
- mvc.perform(get("/")).andExpect(status().is3xxRedirection()).andExpect(redirectedUrl("/swagger-ui/index.html"));
+ mvc.perform(get("/")).andExpect(status().isOk()).andExpect(forwardedUrl("/index.html"));
+ for(String resource:java.util.List.of("/index.html","/css/app.css","/js/app.js","/js/api.js","/js/catalogs.js","/js/operations.js","/js/warehouse.js","/js/dashboard.js")) mvc.perform(get(resource)).andExpect(status().isOk());
  mvc.perform(get("/swagger-ui/index.html")).andExpect(status().isOk());
  mvc.perform(get("/v3/api-docs")).andExpect(status().isOk()).andExpect(jsonPath("$.components.securitySchemes.basicAuth.scheme").value("basic"));
  mvc.perform(get("/actuator/health")).andExpect(status().isOk()).andExpect(jsonPath("$.status").value("UP")).andExpect(jsonPath("$.components").doesNotExist());

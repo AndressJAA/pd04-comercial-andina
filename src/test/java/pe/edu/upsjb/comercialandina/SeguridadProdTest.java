@@ -19,4 +19,10 @@ class SeguridadProdTest {
  mvc.perform(post("/api/productos").with(httpBasic("docente-prueba","incorrecta")).contentType("application/json").content("{}")).andExpect(status().isUnauthorized());
  mvc.perform(post("/api/productos").with(httpBasic("docente-prueba","solo-prueba-no-produccion")).contentType("application/json").content(new com.fasterxml.jackson.databind.ObjectMapper().writeValueAsString(java.util.Map.of("codigo","SEG","descripcion","Demo","unidadMedida","UND","precioVenta",20)))).andExpect(status().isCreated());
  }
+
+ @Test void rechazaEscriturasDeOtroSitio() throws Exception {
+ mvc.perform(post("/api/productos").header("Origin","https://otro.example").header("Sec-Fetch-Site","cross-site").with(httpBasic("docente-prueba","solo-prueba-no-produccion")).contentType("application/json").content("{}")).andExpect(status().isForbidden());
+ mvc.perform(get("/api/acceso")).andExpect(status().isUnauthorized());
+ mvc.perform(get("/api/acceso").with(httpBasic("docente-prueba","solo-prueba-no-produccion"))).andExpect(status().isOk());
+ }
 }

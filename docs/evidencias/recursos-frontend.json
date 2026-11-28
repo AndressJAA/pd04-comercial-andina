@@ -1,0 +1,57 @@
+[
+  {
+    "ruta": "/",
+    "status": 200,
+    "bytes": 1312
+  },
+  {
+    "ruta": "/index.html",
+    "status": 200,
+    "bytes": 1312
+  },
+  {
+    "ruta": "/css/app.css",
+    "status": 200,
+    "bytes": 6691
+  },
+  {
+    "ruta": "/js/app.js",
+    "status": 200,
+    "bytes": 3981
+  },
+  {
+    "ruta": "/js/api.js",
+    "status": 200,
+    "bytes": 1759
+  },
+  {
+    "ruta": "/js/ui.js",
+    "status": 200,
+    "bytes": 2782
+  },
+  {
+    "ruta": "/js/catalogs.js",
+    "status": 200,
+    "bytes": 3195
+  },
+  {
+    "ruta": "/js/operations.js",
+    "status": 200,
+    "bytes": 6559
+  },
+  {
+    "ruta": "/js/warehouse.js",
+    "status": 200,
+    "bytes": 4789
+  },
+  {
+    "ruta": "/js/dashboard.js",
+    "status": 200,
+    "bytes": 1995
+  },
+  {
+    "ruta": "/swagger-ui/index.html",
+    "status": 200,
+    "bytes": 734
+  }
+]

@@ -1,9 +1,16 @@
-param([string]$BaseUrl = "http://localhost:8080")
+param([string]$BaseUrl = "http://localhost:8080", [switch]$Autenticar)
 $ErrorActionPreference = "Stop"
+$headers = @{}
+if ($Autenticar) {
+    $credential = Get-Credential -Message "Acceso administrativo Comercial Andina"
+    $pair = $credential.UserName + ":" + $credential.GetNetworkCredential().Password
+    $headers.Authorization = "Basic " + [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($pair))
+    $pair = $null
+}
 Set-Location (Split-Path $PSScriptRoot -Parent)
 function Post-Json([string]$Path, $Body) {
     $json = $Body | ConvertTo-Json -Depth 10 -Compress
-    $response = Invoke-WebRequest -UseBasicParsing -Method Post -Uri "$BaseUrl/api/$Path" -ContentType "application/json; charset=utf-8" -Body ([System.Text.Encoding]::UTF8.GetBytes($json))
+    $response = Invoke-WebRequest -Headers $headers -UseBasicParsing -Method Post -Uri "$BaseUrl/api/$Path" -ContentType "application/json; charset=utf-8" -Body ([System.Text.Encoding]::UTF8.GetBytes($json))
     if ($null -ne $script:operacionesRaw) { $script:operacionesRaw.Add($response.Content) }
     $response.Content | ConvertFrom-Json
 }
@@ -32,3 +39,6 @@ New-Item -ItemType Directory -Force 'target' | Out-Null
 $resultado | Set-Content -Encoding UTF8 'target/demo-resultados.json'
 $kardex | Select-Object id,tipo,cantidadEntrada,cantidadSalida,costoUnitario,stockPosterior,costoPromedioPosterior,valorSaldoMonetario | Format-Table -AutoSize
 Write-Host "Producto $($producto.id): stock 60; valor PEN 746.00. Respuestas en target/demo-resultados.json"
+
+$headers.Clear()
+$credential = $null

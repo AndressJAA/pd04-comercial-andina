@@ -21,8 +21,9 @@ public class SecurityConfig {
  UserDetailsService sinUsuarios() { return new InMemoryUserDetailsManager(); }
  @Bean SecurityFilterChain seguridad(HttpSecurity http,Environment env) throws Exception {
  boolean prod=env.matchesProfiles("prod");
+ http.addFilterBefore(new BrowserWriteFilter(), org.springframework.security.web.authentication.www.BasicAuthenticationFilter.class);
  http.csrf(c->c.disable()).sessionManagement(s->s.sessionCreationPolicy(SessionCreationPolicy.STATELESS));
- if(prod) http.authorizeHttpRequests(a->a.requestMatchers(HttpMethod.GET,"/**").permitAll().anyRequest().hasRole("ADMIN")).httpBasic(b->{});
+ if(prod) http.authorizeHttpRequests(a->a.requestMatchers("/api/acceso").hasRole("ADMIN").requestMatchers(HttpMethod.GET,"/**").permitAll().anyRequest().hasRole("ADMIN")).httpBasic(b->{});
  else http.authorizeHttpRequests(a->a.anyRequest().permitAll());
  return http.build();
  }

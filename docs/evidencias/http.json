@@ -226,12 +226,12 @@
     "ruta": "/api/kardex/1",
     "solicitud": null,
     "codigoHTTP": 200,
-    "respuestaJSON": "[{\"id\":1,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.606043Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":100.000000,\"valorEntrada\":1000.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":10.000000000000,\"importeMonetario\":1000.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":10.000000000000,\"valorSaldo\":1000.000000000000,\"valorSaldoMonetario\":1000.00},{\"id\":2,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.660043Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":50.000000,\"valorEntrada\":700.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":14.000000000000,\"importeMonetario\":700.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":150.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":1700.000000000000,\"valorSaldoMonetario\":1700.00},{\"id\":3,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.726041Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":80.000000,\"valorSalida\":906.666666666640,\"costoUnitario\":11.333333333333,\"importeMonetario\":906.67,\"ajusteRedondeo\":0E-12,\"stockPosterior\":70.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":793.333333333360,\"valorSaldoMonetario\":793.33}]",
+    "respuestaJSON": "[{\"id\":1,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.870491Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":100.000000,\"valorEntrada\":1000.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":10.000000000000,\"importeMonetario\":1000.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":10.000000000000,\"valorSaldo\":1000.000000000000,\"valorSaldoMonetario\":1000.00},{\"id\":2,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.919489Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":50.000000,\"valorEntrada\":700.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":14.000000000000,\"importeMonetario\":700.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":150.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":1700.000000000000,\"valorSaldoMonetario\":1700.00},{\"id\":3,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.997112Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":80.000000,\"valorSalida\":906.666666666640,\"costoUnitario\":11.333333333333,\"importeMonetario\":906.67,\"ajusteRedondeo\":0E-12,\"stockPosterior\":70.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":793.333333333360,\"valorSaldoMonetario\":793.33}]",
     "respuesta": [
       {
         "id": 1,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.606043Z",
+        "registradoEn": "2026-11-28T22:20:13.870491Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-1",
         "operacionId": 1,
@@ -252,7 +252,7 @@
       {
         "id": 2,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.660043Z",
+        "registradoEn": "2026-11-28T22:20:13.919489Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-2",
         "operacionId": 2,
@@ -273,7 +273,7 @@
       {
         "id": 3,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.726041Z",
+        "registradoEn": "2026-11-28T22:20:13.997112Z",
         "tipo": "SALIDA",
         "documentoOrigen": "VENTA-1",
         "operacionId": 1,
@@ -391,12 +391,12 @@
     "ruta": "/api/kardex/1",
     "solicitud": null,
     "codigoHTTP": 200,
-    "respuestaJSON": "[{\"id\":1,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.606043Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":100.000000,\"valorEntrada\":1000.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":10.000000000000,\"importeMonetario\":1000.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":10.000000000000,\"valorSaldo\":1000.000000000000,\"valorSaldoMonetario\":1000.00},{\"id\":2,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.660043Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":50.000000,\"valorEntrada\":700.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":14.000000000000,\"importeMonetario\":700.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":150.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":1700.000000000000,\"valorSaldoMonetario\":1700.00},{\"id\":3,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.726041Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":80.000000,\"valorSalida\":906.666666666640,\"costoUnitario\":11.333333333333,\"importeMonetario\":906.67,\"ajusteRedondeo\":0E-12,\"stockPosterior\":70.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":793.333333333360,\"valorSaldoMonetario\":793.33},{\"id\":4,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.792042Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-3\",\"operacionId\":3,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":30.000000,\"valorEntrada\":450.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":15.000000000000,\"importeMonetario\":450.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":1243.333333333360,\"valorSaldoMonetario\":1243.33},{\"id\":5,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.807046Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":40.000000,\"valorSalida\":497.333333333360,\"costoUnitario\":12.433333333334,\"importeMonetario\":497.33,\"ajusteRedondeo\":0E-12,\"stockPosterior\":60.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":746.000000000000,\"valorSaldoMonetario\":746.00}]",
+    "respuestaJSON": "[{\"id\":1,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.870491Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":100.000000,\"valorEntrada\":1000.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":10.000000000000,\"importeMonetario\":1000.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":10.000000000000,\"valorSaldo\":1000.000000000000,\"valorSaldoMonetario\":1000.00},{\"id\":2,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.919489Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":50.000000,\"valorEntrada\":700.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":14.000000000000,\"importeMonetario\":700.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":150.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":1700.000000000000,\"valorSaldoMonetario\":1700.00},{\"id\":3,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.997112Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":80.000000,\"valorSalida\":906.666666666640,\"costoUnitario\":11.333333333333,\"importeMonetario\":906.67,\"ajusteRedondeo\":0E-12,\"stockPosterior\":70.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":793.333333333360,\"valorSaldoMonetario\":793.33},{\"id\":4,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:14.054112Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-3\",\"operacionId\":3,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":30.000000,\"valorEntrada\":450.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":15.000000000000,\"importeMonetario\":450.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":1243.333333333360,\"valorSaldoMonetario\":1243.33},{\"id\":5,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:14.069108Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":40.000000,\"valorSalida\":497.333333333360,\"costoUnitario\":12.433333333334,\"importeMonetario\":497.33,\"ajusteRedondeo\":0E-12,\"stockPosterior\":60.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":746.000000000000,\"valorSaldoMonetario\":746.00}]",
     "respuesta": [
       {
         "id": 1,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.606043Z",
+        "registradoEn": "2026-11-28T22:20:13.870491Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-1",
         "operacionId": 1,
@@ -417,7 +417,7 @@
       {
         "id": 2,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.660043Z",
+        "registradoEn": "2026-11-28T22:20:13.919489Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-2",
         "operacionId": 2,
@@ -438,7 +438,7 @@
       {
         "id": 3,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.726041Z",
+        "registradoEn": "2026-11-28T22:20:13.997112Z",
         "tipo": "SALIDA",
         "documentoOrigen": "VENTA-1",
         "operacionId": 1,
@@ -459,7 +459,7 @@
       {
         "id": 4,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.792042Z",
+        "registradoEn": "2026-11-28T22:20:14.054112Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-3",
         "operacionId": 3,
@@ -480,7 +480,7 @@
       {
         "id": 5,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.807046Z",
+        "registradoEn": "2026-11-28T22:20:14.069108Z",
         "tipo": "SALIDA",
         "documentoOrigen": "VENTA-2",
         "operacionId": 2,
@@ -566,9 +566,9 @@
       ]
     },
     "codigoHTTP": 409,
-    "respuestaJSON": "{\"timestamp\":\"2026-11-28T21:52:01.874043200Z\",\"status\":409,\"error\":\"Conflict\",\"mensaje\":\"Stock insuficiente para producto 1. Disponible: 60.000000, solicitado: 61\",\"ruta\":\"/api/ventas\",\"detalles\":[]}",
+    "respuestaJSON": "{\"timestamp\":\"2026-11-28T22:20:14.132118Z\",\"status\":409,\"error\":\"Conflict\",\"mensaje\":\"Stock insuficiente para producto 1. Disponible: 60.000000, solicitado: 61\",\"ruta\":\"/api/ventas\",\"detalles\":[]}",
     "respuesta": {
-      "timestamp": "2026-11-28T21:52:01.874043200Z",
+      "timestamp": "2026-11-28T22:20:14.132118Z",
       "status": 409,
       "error": "Conflict",
       "mensaje": "Stock insuficiente para producto 1. Disponible: 60.000000, solicitado: 61",
@@ -600,12 +600,12 @@
     "ruta": "/api/kardex/1",
     "solicitud": null,
     "codigoHTTP": 200,
-    "respuestaJSON": "[{\"id\":1,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.606043Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":100.000000,\"valorEntrada\":1000.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":10.000000000000,\"importeMonetario\":1000.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":10.000000000000,\"valorSaldo\":1000.000000000000,\"valorSaldoMonetario\":1000.00},{\"id\":2,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.660043Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":50.000000,\"valorEntrada\":700.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":14.000000000000,\"importeMonetario\":700.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":150.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":1700.000000000000,\"valorSaldoMonetario\":1700.00},{\"id\":3,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.726041Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":80.000000,\"valorSalida\":906.666666666640,\"costoUnitario\":11.333333333333,\"importeMonetario\":906.67,\"ajusteRedondeo\":0E-12,\"stockPosterior\":70.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":793.333333333360,\"valorSaldoMonetario\":793.33},{\"id\":4,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.792042Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-3\",\"operacionId\":3,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":30.000000,\"valorEntrada\":450.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":15.000000000000,\"importeMonetario\":450.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":1243.333333333360,\"valorSaldoMonetario\":1243.33},{\"id\":5,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.807046Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":40.000000,\"valorSalida\":497.333333333360,\"costoUnitario\":12.433333333334,\"importeMonetario\":497.33,\"ajusteRedondeo\":0E-12,\"stockPosterior\":60.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":746.000000000000,\"valorSaldoMonetario\":746.00}]",
+    "respuestaJSON": "[{\"id\":1,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.870491Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":100.000000,\"valorEntrada\":1000.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":10.000000000000,\"importeMonetario\":1000.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":10.000000000000,\"valorSaldo\":1000.000000000000,\"valorSaldoMonetario\":1000.00},{\"id\":2,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.919489Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":50.000000,\"valorEntrada\":700.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":14.000000000000,\"importeMonetario\":700.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":150.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":1700.000000000000,\"valorSaldoMonetario\":1700.00},{\"id\":3,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.997112Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":80.000000,\"valorSalida\":906.666666666640,\"costoUnitario\":11.333333333333,\"importeMonetario\":906.67,\"ajusteRedondeo\":0E-12,\"stockPosterior\":70.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":793.333333333360,\"valorSaldoMonetario\":793.33},{\"id\":4,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:14.054112Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-3\",\"operacionId\":3,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":30.000000,\"valorEntrada\":450.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":15.000000000000,\"importeMonetario\":450.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":1243.333333333360,\"valorSaldoMonetario\":1243.33},{\"id\":5,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:14.069108Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":40.000000,\"valorSalida\":497.333333333360,\"costoUnitario\":12.433333333334,\"importeMonetario\":497.33,\"ajusteRedondeo\":0E-12,\"stockPosterior\":60.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":746.000000000000,\"valorSaldoMonetario\":746.00}]",
     "respuesta": [
       {
         "id": 1,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.606043Z",
+        "registradoEn": "2026-11-28T22:20:13.870491Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-1",
         "operacionId": 1,
@@ -626,7 +626,7 @@
       {
         "id": 2,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.660043Z",
+        "registradoEn": "2026-11-28T22:20:13.919489Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-2",
         "operacionId": 2,
@@ -647,7 +647,7 @@
       {
         "id": 3,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.726041Z",
+        "registradoEn": "2026-11-28T22:20:13.997112Z",
         "tipo": "SALIDA",
         "documentoOrigen": "VENTA-1",
         "operacionId": 1,
@@ -668,7 +668,7 @@
       {
         "id": 4,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.792042Z",
+        "registradoEn": "2026-11-28T22:20:14.054112Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-3",
         "operacionId": 3,
@@ -689,7 +689,7 @@
       {
         "id": 5,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.807046Z",
+        "registradoEn": "2026-11-28T22:20:14.069108Z",
         "tipo": "SALIDA",
         "documentoOrigen": "VENTA-2",
         "operacionId": 2,
@@ -783,12 +783,12 @@
     "ruta": "/api/kardex/1",
     "solicitud": null,
     "codigoHTTP": 200,
-    "respuestaJSON": "[{\"id\":1,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.606043Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":100.000000,\"valorEntrada\":1000.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":10.000000000000,\"importeMonetario\":1000.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":10.000000000000,\"valorSaldo\":1000.000000000000,\"valorSaldoMonetario\":1000.00},{\"id\":2,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.660043Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":50.000000,\"valorEntrada\":700.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":14.000000000000,\"importeMonetario\":700.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":150.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":1700.000000000000,\"valorSaldoMonetario\":1700.00},{\"id\":3,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.726041Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":80.000000,\"valorSalida\":906.666666666640,\"costoUnitario\":11.333333333333,\"importeMonetario\":906.67,\"ajusteRedondeo\":0E-12,\"stockPosterior\":70.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":793.333333333360,\"valorSaldoMonetario\":793.33},{\"id\":4,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.792042Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-3\",\"operacionId\":3,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":30.000000,\"valorEntrada\":450.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":15.000000000000,\"importeMonetario\":450.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":1243.333333333360,\"valorSaldoMonetario\":1243.33},{\"id\":5,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T21:52:01.807046Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":40.000000,\"valorSalida\":497.333333333360,\"costoUnitario\":12.433333333334,\"importeMonetario\":497.33,\"ajusteRedondeo\":0E-12,\"stockPosterior\":60.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":746.000000000000,\"valorSaldoMonetario\":746.00}]",
+    "respuestaJSON": "[{\"id\":1,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.870491Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":100.000000,\"valorEntrada\":1000.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":10.000000000000,\"importeMonetario\":1000.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":10.000000000000,\"valorSaldo\":1000.000000000000,\"valorSaldoMonetario\":1000.00},{\"id\":2,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.919489Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":50.000000,\"valorEntrada\":700.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":14.000000000000,\"importeMonetario\":700.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":150.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":1700.000000000000,\"valorSaldoMonetario\":1700.00},{\"id\":3,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:13.997112Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-1\",\"operacionId\":1,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":80.000000,\"valorSalida\":906.666666666640,\"costoUnitario\":11.333333333333,\"importeMonetario\":906.67,\"ajusteRedondeo\":0E-12,\"stockPosterior\":70.000000,\"costoPromedioPosterior\":11.333333333333,\"valorSaldo\":793.333333333360,\"valorSaldoMonetario\":793.33},{\"id\":4,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:14.054112Z\",\"tipo\":\"ENTRADA\",\"documentoOrigen\":\"COMPRA-3\",\"operacionId\":3,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":30.000000,\"valorEntrada\":450.000000000000,\"cantidadSalida\":0,\"valorSalida\":0E-12,\"costoUnitario\":15.000000000000,\"importeMonetario\":450.00,\"ajusteRedondeo\":0E-12,\"stockPosterior\":100.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":1243.333333333360,\"valorSaldoMonetario\":1243.33},{\"id\":5,\"fecha\":\"2026-11-28\",\"registradoEn\":\"2026-11-28T22:20:14.069108Z\",\"tipo\":\"SALIDA\",\"documentoOrigen\":\"VENTA-2\",\"operacionId\":2,\"productoId\":1,\"moneda\":\"PEN\",\"cantidadEntrada\":0,\"valorEntrada\":0E-12,\"cantidadSalida\":40.000000,\"valorSalida\":497.333333333360,\"costoUnitario\":12.433333333334,\"importeMonetario\":497.33,\"ajusteRedondeo\":0E-12,\"stockPosterior\":60.000000,\"costoPromedioPosterior\":12.433333333334,\"valorSaldo\":746.000000000000,\"valorSaldoMonetario\":746.00}]",
     "respuesta": [
       {
         "id": 1,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.606043Z",
+        "registradoEn": "2026-11-28T22:20:13.870491Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-1",
         "operacionId": 1,
@@ -809,7 +809,7 @@
       {
         "id": 2,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.660043Z",
+        "registradoEn": "2026-11-28T22:20:13.919489Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-2",
         "operacionId": 2,
@@ -830,7 +830,7 @@
       {
         "id": 3,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.726041Z",
+        "registradoEn": "2026-11-28T22:20:13.997112Z",
         "tipo": "SALIDA",
         "documentoOrigen": "VENTA-1",
         "operacionId": 1,
@@ -851,7 +851,7 @@
       {
         "id": 4,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.792042Z",
+        "registradoEn": "2026-11-28T22:20:14.054112Z",
         "tipo": "ENTRADA",
         "documentoOrigen": "COMPRA-3",
         "operacionId": 3,
@@ -872,7 +872,7 @@
       {
         "id": 5,
         "fecha": "2026-11-28",
-        "registradoEn": "2026-11-28T21:52:01.807046Z",
+        "registradoEn": "2026-11-28T22:20:14.069108Z",
         "tipo": "SALIDA",
         "documentoOrigen": "VENTA-2",
         "operacionId": 2,
