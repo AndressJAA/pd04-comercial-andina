@@ -1,0 +1,23 @@
+{
+  "origen": "https://pd04-comercial-andina.onrender.com",
+  "entorno": "Produccion Render; PostgreSQL/Neon segun configuracion de despliegue",
+  "productoId": 1,
+  "codigo": "DEMO-PPM-001",
+  "cantidades": {
+    "productos": 12,
+    "proveedores": 5,
+    "clientes": 8,
+    "compras": 15,
+    "ventas": 10,
+    "inventario": 12
+  },
+  "conflictoPPM": false,
+  "salud": {
+    "status": "UP",
+    "groups": [
+      "liveness",
+      "readiness"
+    ]
+  },
+  "stockInsuficiente": "409 sin cambios"
+}

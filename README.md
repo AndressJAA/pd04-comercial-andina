@@ -277,3 +277,23 @@ Demostracion visual y remota: docs/demo-interfaz.md.
 Validacion visual pendiente: el host de navegador y el canal nativo de
 Computer Use no estuvieron disponibles; no se afirma una revision real
 en 1920x1080, 1366x768, tablet ni movil. Existen reglas CSS para esos rangos.
+
+## Datos ficticios verificados en produccion
+Carga REST completada en Render/PostgreSQL Neon: 12 productos, 5 proveedores,
+8 clientes, 15 compras y 10 ventas. El producto DEMO-PPM-001 (ID 1)
+conserva exclusivamente los cinco movimientos obligatorios: stock 60,
+promedio 12.433333333334, valor PEN 746.00. Venta de 61 rechazada con 409,
+sin cambios en inventario, Kardex ni ventas. Salud UP y raiz HTTP 200.
+Esta comprobacion de disponibilidad supera la espera agotada descrita
+en la entrega anterior; no sustituye una auditoria visual en navegador.
+
+Evidencias reales: docs/evidencias/produccion/resultados.md y archivos JSON.
+Son distintas de las pruebas H2 de docs/evidencias/.
+Verificacion de solo lectura: python scripts/verificar-produccion.py.
+Carga reproducible: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/poblar-produccion.ps1.
+Solicita credenciales localmente, solo en memoria; no las publica.
+No ejecutar dos cargas simultaneas. Reconcilia catalogos y operaciones por
+contenido antes de escribir; detiene la secuencia PPM ante movimientos
+inesperados y no reintenta automaticamente un POST con respuesta incierta.
+No elimina datos ni utiliza SQL. No es necesario volver a poblar: ya esta listo
+para capturas. No se modificaron frontend, backend ni reglas de negocio.

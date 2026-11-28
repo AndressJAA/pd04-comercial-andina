@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-28T22:32:23.456861+00:00",
+  "method": "POST",
+  "path": "/api/ventas",
+  "request": {
+    "fecha": "2026-11-28",
+    "clienteId": 1,
+    "detalles": [
+      {
+        "productoId": 1,
+        "cantidad": 61,
+        "precioVenta": 25
+      }
+    ]
+  },
+  "status": 409,
+  "responseJSON": "{\"timestamp\":\"2026-11-28T22:32:23.212134409Z\",\"status\":409,\"error\":\"Conflict\",\"mensaje\":\"Stock insuficiente para producto 1. Disponible: 60.000000, solicitado: 61\",\"ruta\":\"/api/ventas\",\"detalles\":[]}"
+}
