@@ -1,4 +1,7 @@
 FROM eclipse-temurin:17-jdk-jammy AS build
+# Keep the ZIP distribution selected by Maven Wrapper (checksum is for ZIP).
+RUN apt-get update && apt-get install -y --no-install-recommends unzip curl \
+    && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 COPY .mvn .mvn
 COPY mvnw pom.xml ./
